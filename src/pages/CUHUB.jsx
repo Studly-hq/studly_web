@@ -6,7 +6,7 @@ const CUHUB = () => {
     const [isLoading, setIsLoading] = useState(true);
 
     return (
-        <div className="w-full h-full bg-reddit-bg overflow-hidden flex flex-col pt-2 relative">
+        <div className="relative flex h-full min-h-0 w-full flex-1 flex-col overflow-hidden bg-reddit-bg pb-20 pt-2 md:pb-0">
             {isLoading && (
                 <div className="absolute inset-0 flex items-center justify-center bg-reddit-bg z-10">
                     <Loader2 className="animate-spin text-reddit-orange" size={48} />

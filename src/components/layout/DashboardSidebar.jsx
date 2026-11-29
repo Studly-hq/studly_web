@@ -12,6 +12,7 @@ import {
   ArrowUp01Icon,
   CreditCardIcon,
   CalendarIcon,
+  GraduationCapIcon,
 } from '@hugeicons/core-free-icons';
 import { Flame, Trophy } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
@@ -37,6 +38,7 @@ import { Switch } from '../ui/switch';
 
 const NAV_ITEMS = [
   { label: 'Home', icon: Home04Icon, path: '/home', match: ['/home', '/study'] },
+  { label: 'CUHUB', icon: GraduationCapIcon, path: '/cuhub', match: ['/cuhub'] },
   { label: 'Community', icon: UsersIcon, path: '/feed', match: ['/feed', '/explore', '/saved', '/post'] },
   { label: 'Leaderboard', icon: TrophyIcon, path: '/leaderboard', match: ['/leaderboard'] },
   { label: 'Streak', icon: CalendarIcon, path: '/streak', match: ['/streak'] },
